@@ -12,11 +12,11 @@ pytest-cov==7.1.0
 numpy>=1.26
 
 # OpenAI-compatible server (speech_toolkit/server.py) and its TestClient; uvicorn is mocked in tests
-fastapi==0.162.0
-httpx==0.28.1
-python-multipart==0.0.33
+fastapi==0.165.0
+httpx==0.29.0
+python-multipart==0.0.34
 # The official OpenAI SDK, which the server's tests drive through the TestClient (tests/test_server_stream.py)
-openai==3.42.1
+openai==3.60.0
 
 # Code quality
 black==26.10.1
