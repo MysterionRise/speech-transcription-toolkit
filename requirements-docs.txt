@@ -8,13 +8,13 @@
 # so the package's own dependencies (and torch, fastapi) aren't needed.
 
 mkdocs==1.6.1
-mkdocs-material==9.8.0
+mkdocs-material==9.8.3
 
 # The API reference, from the docstrings; docs/_ext/griffe_docstrings.py is a griffe extension
 mkdocstrings[python]==1.0.8
-mkdocstrings-python==2.0.10
+mkdocstrings-python==2.0.11
 griffelib==2.4.1
-black==26.10.1  # wraps long signatures, one parameter per line; the same version as requirements-dev.txt
+black==26.12.0  # wraps long signatures, one parameter per line; the same version as requirements-dev.txt
 
 # Lists nested with 2 spaces, as on GitHub (see mkdocs.yml)
 mdx-truly-sane-lists==1.3
